@@ -1,0 +1,50 @@
+[
+  {
+    "id": "me88wucqhnfv22yqxs",
+    "user_id": "me88wfzjatk0a0ntyl",
+    "name": "11111",
+    "description": null,
+    "word_count": 23,
+    "study_count": 0,
+    "last_studied_date": null,
+    "next_review_date": null,
+    "created_at": "2025-08-12T07:54:21.482Z",
+    "updated_at": "2025-08-12T07:54:21.482Z"
+  },
+  {
+    "id": "me891p1ior855ohap",
+    "user_id": "me8015hi2d5lh87ifty",
+    "name": "Unit 1 - Family",
+    "description": "Từ vựng về gia đình và người thân",
+    "word_count": 25,
+    "study_count": 0,
+    "last_studied_date": null,
+    "next_review_date": null,
+    "created_at": "2025-08-12T07:58:07.878Z",
+    "updated_at": "2025-08-12T07:58:07.878Z"
+  },
+  {
+    "id": "me891p1jwlns4167zq",
+    "user_id": "me8015hi2d5lh87ifty",
+    "name": "Unit 2 - Food & Drinks",
+    "description": "Các loại thức ăn và đồ uống hàng ngày",
+    "word_count": 30,
+    "study_count": 0,
+    "last_studied_date": null,
+    "next_review_date": null,
+    "created_at": "2025-08-12T07:58:07.879Z",
+    "updated_at": "2025-08-12T07:58:07.879Z"
+  },
+  {
+    "id": "me891p1l8e5dy1amzn2",
+    "user_id": "me8015hi2d5lh87ifty",
+    "name": "Business English Basics",
+    "description": "Thuật ngữ kinh doanh cơ bản cho công việc",
+    "word_count": 40,
+    "study_count": 0,
+    "last_studied_date": null,
+    "next_review_date": null,
+    "created_at": "2025-08-12T07:58:07.881Z",
+    "updated_at": "2025-08-12T07:58:07.881Z"
+  }
+]
